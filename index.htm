@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Intro API Canvas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+
+    <div class="container mt-4">
+        <h2 class="text-center mb-4">Dibujando formas con Canvas</h2>
+
+        <div class="row g-4">
+
+            <!-- Rectángulo -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Rectángulo</div>
+                    <div class="card-body">
+                        <canvas id="canvasRect" width="200" height="150"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Triángulo -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Triángulo</div>
+                    <div class="card-body">
+                        <canvas id="canvasTri" width="200" height="150"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Círculo -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Círculo</div>
+                    <div class="card-body">
+                        <canvas id="canvasCirc" width="200" height="150"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mover la pluma -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Mover la pluma (moveTo)</div>
+                    <div class="card-body">
+                        <canvas id="canvasMove" width="150" height="150"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Líneas con lineTo -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Líneas (lineTo)</div>
+                    <div class="card-body">
+                        <canvas id="canvasLine" width="180" height="150"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arcos con arc() -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Arcos (arc)</div>
+                    <div class="card-body">
+                        <canvas id="canvasArc" width="150" height="200"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Curva Bézier - Corazón -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Curva Bézier (Corazón)</div>
+                    <div class="card-body">
+                        <canvas id="canvasHeart" width="150" height="150"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Curvas cúbicas de Bézier -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Curvas cúbicas de Bézier</div>
+                    <div class="card-body">
+                        <canvas id="canvasBezierCubic" width="150" height="150"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rectángulos con rect() -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Rectángulos (rect)</div>
+                    <div class="card-body">
+                        <canvas id="canvasRectPath" width="200" height="150"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Combinación de trazados -->
+            <div class="col-md-6">
+                <div class="card text-center">
+                    <div class="card-header">Combinación de trazados</div>
+                    <div class="card-body">
+                        <canvas id="canvasCombo" width="180" height="180"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Path2D -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Path2D (Rectángulo y Círculo)</div>
+                    <div class="card-body">
+                        <canvas id="canvasPath2D" width="200" height="120"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Path2D con SVG Path -->
+            <div class="col-md-4">
+                <div class="card text-center">
+                    <div class="card-header">Path2D (SVG Path)</div>
+                    <div class="card-body">
+                        <canvas id="canvasSVGPath" width="200" height="150"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+    <footer class="footer mt-5 py-3">
+    <div class="container text-center">
+        <p class="mb-1 fw-bold">ARELY TELLEZ SALAS</p>
+        <p class="mb-1">N.C. 22200791</p>
+        <p class="mb-1">INTRODUCCIÓN A LA GRAFICACIÓN 2D</p>
+        <p class="mb-0">DESARROLLO DE SOLUCIONES EN AMBIENTES VIRTUALES</p>
+    </div>
+</footer>
+
+</body>
+
+</html>
